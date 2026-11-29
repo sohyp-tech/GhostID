@@ -48,7 +48,7 @@ GhostID/
 ## Requirements
 
 - Python 3.10 or newer
-- Node.js 18 or newer and npm
+- Node.js 16 or newer and npm
 - A database supported by SQLAlchemy; configure its connection URL in the backend environment
 
 ## Run locally
@@ -91,7 +91,7 @@ In another terminal:
 ```bash
 cd frontend
 npm install
-npm run dev
+npm run dev -- --host 127.0.0.1
 ```
 
 Open the local URL printed by Vite. The current frontend calls the API at `http://127.0.0.1:8000`.
